@@ -1,0 +1,507 @@
+{
+  "dataset_stats": {
+    "n_obs": 200,
+    "mean_musd": 32501.96,
+    "std_musd": 9194.727399884727,
+    "min_musd": 15217.0,
+    "min_date": "2010-01",
+    "max_musd": 52820.0,
+    "max_date": "2023-05",
+    "q25_musd": 25618.25,
+    "median_musd": 30401.0,
+    "q75_musd": 40561.75
+  },
+  "monthly_profile": {
+    "peak_month": "Mei",
+    "peak_mean": 39411.0,
+    "trough_month": "Feb",
+    "trough_mean": 25115.117647058825,
+    "rolling12_first": 21527.333333333332,
+    "rolling12_last": 43381.75
+  },
+  "split": {
+    "n_total": 200,
+    "n_train": 160,
+    "n_test": 40,
+    "train_range": "2010-01 s.d. 2023-04",
+    "test_range": "2023-05 s.d. 2026-08",
+    "train_mean": 29817.21875,
+    "train_std": 7958.150100828659,
+    "test_mean": 43240.925,
+    "test_std": 5033.168408169947
+  },
+  "stationarity": [
+    {
+      "Transformasi": "Asli y_t",
+      "ADF_Stat": -0.1882,
+      "ADF_p": 0.9399,
+      "KPSS_Stat": 1.6575,
+      "KPSS_p": 0.01,
+      "Status": "Non-stasioner"
+    },
+    {
+      "Transformasi": "Diff(1) y_t",
+      "ADF_Stat": -2.8888,
+      "ADF_p": 0.0467,
+      "KPSS_Stat": 0.2012,
+      "KPSS_p": 0.1,
+      "Status": "Stasioner"
+    },
+    {
+      "Transformasi": "Diff(12) y_t",
+      "ADF_Stat": -2.0858,
+      "ADF_p": 0.2503,
+      "KPSS_Stat": 0.6375,
+      "KPSS_p": 0.0192,
+      "Status": "Non-stasioner"
+    },
+    {
+      "Transformasi": "Diff(1)+Diff(12) y_t",
+      "ADF_Stat": -3.0359,
+      "ADF_p": 0.0317,
+      "KPSS_Stat": 0.073,
+      "KPSS_p": 0.1,
+      "Status": "Stasioner"
+    },
+    {
+      "Transformasi": "Diff(1)+Diff(12) ln(y_t)",
+      "ADF_Stat": -4.4627,
+      "ADF_p": 0.0002,
+      "KPSS_Stat": 0.0776,
+      "KPSS_p": 0.1,
+      "Status": "Stasioner"
+    }
+  ],
+  "decomposition": {
+    "span_first_5y": 12295.400000000001,
+    "rel_first_5y_pct": 52.20012439315881,
+    "span_last_5y": 16443.200000000004,
+    "rel_last_5y_pct": 38.25580646887436,
+    "resid_std_add": 1165.7713962313533,
+    "resid_std_mul": 0.03194824656837744,
+    "corr_add": 0.25434949184640565,
+    "corr_mul": 0.02606080713789494
+  },
+  "ma_val": [
+    {
+      "n_window": 3,
+      "Val_MAE": 4188.6,
+      "Val_RMSE": 5031.2,
+      "Val_MAPE (%)": 9.78
+    },
+    {
+      "n_window": 6,
+      "Val_MAE": 4974.1,
+      "Val_RMSE": 5709.0,
+      "Val_MAPE (%)": 11.63
+    },
+    {
+      "n_window": 12,
+      "Val_MAE": 4066.0,
+      "Val_RMSE": 5129.1,
+      "Val_MAPE (%)": 9.59
+    }
+  ],
+  "classical_params": {
+    "ses_alpha": 0.9999999850988388,
+    "holt_alpha": 0.9999999850988388,
+    "holt_beta": 0.0,
+    "hw_add_aic": 2315.1046178885545,
+    "hw_add_params": {
+      "smoothing_level": 0.4701410415764455,
+      "smoothing_trend": 0.0,
+      "smoothing_seasonal": 0.0
+    },
+    "hw_mul_aic": 2336.511768221739,
+    "hw_mul_params": {
+      "smoothing_level": 0.37843697042903834,
+      "smoothing_trend": 0.004061913598440965,
+      "smoothing_seasonal": 0.22004858267152355
+    },
+    "linear_intercept": 18393.620518867927,
+    "linear_slope": 141.90805256064698
+  },
+  "sarima_candidates": [
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(0, 1, 1)(0, 1, 1, 12)",
+      "AIC": 2583.21,
+      "AICc": 2583.38,
+      "BIC": 2592.18,
+      "LB_p(12)": 0.0,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(1, 1, 0)(1, 1, 0, 12)",
+      "AIC": 2599.78,
+      "AICc": 2599.95,
+      "BIC": 2608.75,
+      "LB_p(12)": 0.0,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(1, 1, 1)(1, 1, 1, 12)",
+      "AIC": 2574.37,
+      "AICc": 2574.79,
+      "BIC": 2589.32,
+      "LB_p(12)": 0.0008,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(2, 1, 0)(0, 1, 1, 12)",
+      "AIC": 2574.69,
+      "AICc": 2574.97,
+      "BIC": 2586.65,
+      "LB_p(12)": 0.0018,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(2, 1, 1)(1, 1, 0, 12)",
+      "AIC": 2567.83,
+      "AICc": 2568.26,
+      "BIC": 2582.78,
+      "LB_p(12)": 0.2809,
+      "LB_p(24)": 0.0006,
+      "WhiteNoise_12": true,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(2, 1, 1)(1, 1, 1, 12)",
+      "AIC": 2553.82,
+      "AICc": 2554.42,
+      "BIC": 2571.76,
+      "LB_p(12)": 0.5693,
+      "LB_p(24)": 0.017,
+      "WhiteNoise_12": true,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(2, 1, 1)(2, 1, 1, 12)",
+      "AIC": 2554.22,
+      "AICc": 2555.03,
+      "BIC": 2575.15,
+      "LB_p(12)": 0.5538,
+      "LB_p(24)": 0.0223,
+      "WhiteNoise_12": true,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Asli y_t",
+      "Orde": "(2, 1, 2)(1, 1, 1, 12)",
+      "AIC": 2550.01,
+      "AICc": 2550.81,
+      "BIC": 2570.94,
+      "LB_p(12)": 0.0098,
+      "LB_p(24)": 0.0002,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(0, 1, 1)(0, 1, 1, 12)",
+      "AIC": -494.75,
+      "AICc": -494.58,
+      "BIC": -485.77,
+      "LB_p(12)": 0.0,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(1, 1, 0)(1, 1, 0, 12)",
+      "AIC": -455.61,
+      "AICc": -455.44,
+      "BIC": -446.64,
+      "LB_p(12)": 0.0,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(1, 1, 1)(1, 1, 1, 12)",
+      "AIC": -498.41,
+      "AICc": -497.99,
+      "BIC": -483.46,
+      "LB_p(12)": 0.0,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(2, 1, 0)(0, 1, 1, 12)",
+      "AIC": -506.95,
+      "AICc": -506.67,
+      "BIC": -494.99,
+      "LB_p(12)": 0.0073,
+      "LB_p(24)": 0.0,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(2, 1, 1)(1, 1, 0, 12)",
+      "AIC": -497.05,
+      "AICc": -496.63,
+      "BIC": -482.1,
+      "LB_p(12)": 0.4752,
+      "LB_p(24)": 0.011,
+      "WhiteNoise_12": true,
+      "WhiteNoise_24": false
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(2, 1, 1)(1, 1, 1, 12)",
+      "AIC": -514.55,
+      "AICc": -513.95,
+      "BIC": -496.61,
+      "LB_p(12)": 0.528,
+      "LB_p(24)": 0.0789,
+      "WhiteNoise_12": true,
+      "WhiteNoise_24": true
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(2, 1, 1)(2, 1, 1, 12)",
+      "AIC": -516.45,
+      "AICc": -515.64,
+      "BIC": -495.52,
+      "LB_p(12)": 0.4923,
+      "LB_p(24)": 0.0629,
+      "WhiteNoise_12": true,
+      "WhiteNoise_24": true
+    },
+    {
+      "Skala": "Log ln(y_t)",
+      "Orde": "(2, 1, 2)(1, 1, 1, 12)",
+      "AIC": -529.3,
+      "AICc": -528.5,
+      "BIC": -508.37,
+      "LB_p(12)": 0.0328,
+      "LB_p(24)": 0.0043,
+      "WhiteNoise_12": false,
+      "WhiteNoise_24": false
+    }
+  ],
+  "nn_validation": [
+    {
+      "Window": 12,
+      "Arsitektur": "MLP-Res",
+      "Val_MAE": 17060.3,
+      "Val_RMSE": 20222.1,
+      "Val_MAPE (%)": 40.83
+    },
+    {
+      "Window": 12,
+      "Arsitektur": "GRU-48",
+      "Val_MAE": 8030.4,
+      "Val_RMSE": 9146.3,
+      "Val_MAPE (%)": 20.11
+    },
+    {
+      "Window": 12,
+      "Arsitektur": "LSTM-48",
+      "Val_MAE": 8367.9,
+      "Val_RMSE": 9523.6,
+      "Val_MAPE (%)": 20.96
+    },
+    {
+      "Window": 24,
+      "Arsitektur": "MLP-Res",
+      "Val_MAE": 8143.7,
+      "Val_RMSE": 10194.7,
+      "Val_MAPE (%)": 19.26
+    },
+    {
+      "Window": 24,
+      "Arsitektur": "GRU-48",
+      "Val_MAE": 5691.4,
+      "Val_RMSE": 6695.8,
+      "Val_MAPE (%)": 14.22
+    },
+    {
+      "Window": 24,
+      "Arsitektur": "LSTM-48",
+      "Val_MAE": 5838.2,
+      "Val_RMSE": 6876.4,
+      "Val_MAPE (%)": 14.69
+    }
+  ],
+  "nn_scaler": {
+    "mean": 29817.21875,
+    "std": 7933.241901700618
+  },
+  "nn_runs": [
+    {
+      "Model": "MLP-Res (w=24)",
+      "Seed": 42,
+      "Final_Train_MSE": 0.01752,
+      "MAE": 3053.33095703125,
+      "RMSE": 3512.8186659847265,
+      "MAPE (%)": 7.254479599985745,
+      "Bias_Mean": -2181.93720703125
+    },
+    {
+      "Model": "MLP-Res (w=24)",
+      "Seed": 101,
+      "Final_Train_MSE": 0.0149,
+      "MAE": 2479.707421875,
+      "RMSE": 2969.3118590918634,
+      "MAPE (%)": 5.806700872321343,
+      "Bias_Mean": -1562.9091796875
+    },
+    {
+      "Model": "MLP-Res (w=24)",
+      "Seed": 2026,
+      "Final_Train_MSE": 0.01652,
+      "MAE": 1500.85126953125,
+      "RMSE": 1976.7262049540486,
+      "MAPE (%)": 3.5012670624095867,
+      "Bias_Mean": -280.02529296875
+    },
+    {
+      "Model": "GRU-48 (w=24)",
+      "Seed": 42,
+      "Final_Train_MSE": 0.01788,
+      "MAE": 4040.84267578125,
+      "RMSE": 4935.856504590512,
+      "MAPE (%)": 9.822543927971607,
+      "Bias_Mean": -895.94111328125
+    },
+    {
+      "Model": "GRU-48 (w=24)",
+      "Seed": 101,
+      "Final_Train_MSE": 0.01926,
+      "MAE": 3189.8841796875,
+      "RMSE": 3977.9461187313505,
+      "MAPE (%)": 7.813092023614489,
+      "Bias_Mean": -671.0505859375
+    },
+    {
+      "Model": "GRU-48 (w=24)",
+      "Seed": 2026,
+      "Final_Train_MSE": 0.02381,
+      "MAE": 2850.32509765625,
+      "RMSE": 3430.6150341170087,
+      "MAPE (%)": 6.810468955880323,
+      "Bias_Mean": -55.63447265625
+    }
+  ],
+  "evaluation_table": [
+    {
+      "Peringkat": 1,
+      "Metode": "SARIMA(2,1,1)(1,1,1)[12]",
+      "Keluarga": "ARIMA/SARIMA",
+      "MAE": 1374.0181936786753,
+      "RMSE": 1598.5685842416058,
+      "MAPE (%)": 3.2052586885165857,
+      "Bias_Mean": -10.854463898659741
+    },
+    {
+      "Peringkat": 2,
+      "Metode": "Log-SARIMA(2,1,1)(1,1,1)[12]",
+      "Keluarga": "ARIMA/SARIMA",
+      "MAE": 2336.1638494137824,
+      "RMSE": 2876.227080187141,
+      "MAPE (%)": 5.415259901286061,
+      "Bias_Mean": -1956.901615495811
+    },
+    {
+      "Peringkat": 3,
+      "Metode": "MLP-Res (w=24, Mean 3 Run)",
+      "Keluarga": "Soft Computing",
+      "MAE": 2344.6298828125,
+      "RMSE": 2819.618910010213,
+      "MAPE (%)": 5.520815844905559,
+      "Bias_Mean": -1341.6238932291667
+    },
+    {
+      "Peringkat": 4,
+      "Metode": "Holt-Winters (Multiplikatif)",
+      "Keluarga": "Klasik",
+      "MAE": 2578.4264326103753,
+      "RMSE": 2988.915662242915,
+      "MAPE (%)": 5.970398263458089,
+      "Bias_Mean": -2364.3821176410006
+    },
+    {
+      "Peringkat": 5,
+      "Metode": "Holt-Winters (Aditif)",
+      "Keluarga": "Klasik",
+      "MAE": 2685.299863604325,
+      "RMSE": 3147.600303289851,
+      "MAPE (%)": 6.541717660134025,
+      "Bias_Mean": -2216.1914542816294
+    },
+    {
+      "Peringkat": 6,
+      "Metode": "GRU-48 (w=24, Mean 3 Run)",
+      "Keluarga": "Soft Computing",
+      "MAE": 3360.3506510416664,
+      "RMSE": 4114.805885812957,
+      "MAPE (%)": 8.14870163582214,
+      "Bias_Mean": -540.875390625
+    },
+    {
+      "Peringkat": 7,
+      "Metode": "Moving Average (n=3)",
+      "Keluarga": "Klasik",
+      "MAE": 4125.543237038534,
+      "RMSE": 5064.1806339896075,
+      "MAPE (%)": 9.865403936391555,
+      "Bias_Mean": 384.1249999921971
+    },
+    {
+      "Peringkat": 8,
+      "Metode": "Regresi Tren Linear",
+      "Keluarga": "Klasik",
+      "MAE": 4175.022188342319,
+      "RMSE": 5269.9767466854055,
+      "MAPE (%)": 10.24537016034404,
+      "Bias_Mean": -767.0990060647064
+    },
+    {
+      "Peringkat": 9,
+      "Metode": "Simple Exp. Smoothing",
+      "Keluarga": "Klasik",
+      "MAE": 4122.874995481968,
+      "RMSE": 5277.6800722245725,
+      "MAPE (%)": 10.347387403077661,
+      "Bias_Mean": -1776.0749774098397
+    },
+    {
+      "Peringkat": 10,
+      "Metode": "Naive Forecast",
+      "Keluarga": "Klasik (Baseline)",
+      "MAE": 4122.875,
+      "RMSE": 5277.680079826741,
+      "MAPE (%)": 10.347387418306404,
+      "Bias_Mean": -1776.075
+    },
+    {
+      "Peringkat": 11,
+      "Metode": "Holt Trend-Adjusted",
+      "Keluarga": "Klasik",
+      "MAE": 6317.890424681199,
+      "RMSE": 7791.385003781572,
+      "MAPE (%)": 15.96192981662718,
+      "Bias_Mean": -5619.946340748546
+    }
+  ]
+}

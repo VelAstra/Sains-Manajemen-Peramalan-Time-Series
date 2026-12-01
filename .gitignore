@@ -1,0 +1,15 @@
+# Cache & Jupyter checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Slide kuliah & berkas instruksi lokal
+referensi/
+Forecasting Part 1.pdf
+Forecasting Part 2.pdf
+LLM as a Decision Modeling Assistant.pdf
+Tugas Time Series (1).pdf
+
+# Arsip mentah Excel berukuran besar (sudah disediakan CSV & skrip pengunduh)
+data/mrtssales92-present.xls
