@@ -1,15 +1,15 @@
-# Tugas Individu: Peramalan Time Series — Sains Manajemen
+# Tugas Individu: Peramalan Time Series (Sains Manajemen)
 
 **Penyusun:** Rayhan Haldi Hermawan (`24/545406/PA/23176`)  
-**Kelas:** KOMCS — S1 Ilmu Komputer, FMIPA Universitas Gadjah Mada  
+**Kelas:** KOMCS, S1 Ilmu Komputer, FMIPA Universitas Gadjah Mada  
 **Dosen Pengampu:** Rifki Afina Putri, S.T., M.S., Ph.D.
 
 ---
 
-## Ringkasan Proyek
-Proyek ini membandingkan metode peramalan statistik klasik, Box-Jenkins SARIMA, dan *soft computing* (PyTorch MLP-Res dan GRU) pada data penjualan ritel bulanan **U.S. Census Bureau — Monthly Retail Trade Survey (MRTS)** untuk kategori **Building Material and Garden Equipment and Supplies Dealers (NAICS 444)** periode **Januari 2010 – Agustus 2026** (200 observasi). Seluruh metode dievaluasi pada pembagian kronologis 80% data latih (`2010-01` s.d. `2023-04`) dan 20% data uji (`2023-05` s.d. `2026-08`).
+## Ringkasan Tugas
+Tugas ini membandingkan metode peramalan statistik klasik, Box-Jenkins SARIMA, dan *soft computing* (PyTorch MLP-Res dan GRU) pada data penjualan ritel bulanan **U.S. Census Bureau Monthly Retail Trade Survey (MRTS)** untuk kategori **Building Material and Garden Equipment and Supplies Dealers (NAICS 444)** periode **Januari 2010 hingga Agustus 2026** (200 observasi). Seluruh model dievaluasi pada pembagian kronologis 80% data latih (`2010-01` s.d. `2023-04`) dan 20% data uji (`2023-05` s.d. `2026-08`).
 
-### Hasil Ringkas pada Data Uji (40 Bulan)
+### Hasil pada Data Uji (40 Bulan)
 | Peringkat | Metode | Keluarga | MAE ($ Juta) | RMSE ($ Juta) | MAPE (%) |
 | :---: | :--- | :--- | :---: | :---: | :---: |
 | 1 | `SARIMA(2,1,1)(1,1,1)[12]` | ARIMA/SARIMA | 1.374,0 | 1.598,6 | **3,21%** |
@@ -28,7 +28,7 @@ Proyek ini membandingkan metode peramalan statistik klasik, Box-Jenkins SARIMA, 
 
 ## Struktur Berkas
 ```text
-Tugas Peramalan Time Series/
+Sains-Manajemen-Peramalan-Time-Series/
 ├── README.md
 ├── requirements.txt
 ├── Tugas_Peramalan_Time_Series.ipynb
